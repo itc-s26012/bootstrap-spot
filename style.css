@@ -163,6 +163,19 @@ h2 {
   }
 }
 
+/* ナビゲーションバー */
 .site-navbar {
   background-color: #b91c1c;
+}
+
+/* Bootstrapのボタン */
+.btn-primary {
+  background-color: #b91c1c;
+  border-color: #b91c1c;
+}
+
+/* ボタンにマウスを乗せたとき */
+.btn-primary:hover {
+  background-color: #991b1b;
+  border-color: #991b1b;
 }
